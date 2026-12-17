@@ -56,90 +56,90 @@ The **streaming analytics and modern data pipeline** market is valued at roughly
 
 ## 🚀 Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending):
+Sorted by GitHub_Stars (descending):
 
-- **[Pathway (`pathwaycom/pathway`)](https://github.com/pathwaycom/pathway)** [![GitHub stars](https://img.shields.io/github/stars/pathwaycom/pathway?style=social&color=white)](https://github.com/pathwaycom/pathway/stargazers)  
+- **[Pathway (`pathwaycom/pathway`)](https://github.com/pathwaycom/pathway)** [![GitHub_Stars](https://img.shields.io/github/stars/pathwaycom/pathway?style=social&color=white)](https://github.com/pathwaycom/pathway/stargazers)  
   High-throughput open-source Python data processing framework with a Rust differential dataflow engine for unified real-time streaming ETL, live RAG pipelines, and incremental SQL joins.
 
-- **[Apache Spark (`apache/spark`)](https://github.com/apache/spark)** [![GitHub stars](https://img.shields.io/github/stars/apache/spark?style=social&color=white)](https://github.com/apache/spark/stargazers)  
+- **[Apache Spark (`apache/spark`)](https://github.com/apache/spark)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/spark?style=social&color=white)](https://github.com/apache/spark/stargazers)  
   Unified open-source analytics engine supporting declarative micro-batch and continuous streaming SQL/DataFrame pipelines with native Delta Lake and Apache Iceberg integration.
 
-- **[Apache Flink (`apache/flink`)](https://github.com/apache/flink)** [![GitHub stars](https://img.shields.io/github/stars/apache/flink?style=social&color=white)](https://github.com/apache/flink/stargazers)  
+- **[Apache Flink (`apache/flink`)](https://github.com/apache/flink)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/flink?style=social&color=white)](https://github.com/apache/flink/stargazers)  
   Industry-standard open-source distributed stream processing engine featuring declarative Flink SQL for stateful streaming ETL, windowing, joins, and lakehouse sinks (Iceberg, Paimon, Hudi).
 
-- **[Vector (`vectordotdev/vector`)](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+- **[Vector (`vectordotdev/vector`)](https://github.com/vectordotdev/vector)** [![GitHub_Stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
   Ultra-fast, memory-safe open-source observability and event data pipeline written in Rust featuring declarative TOML/YAML routing and Vector Remap Language (VRL) transformations.
 
-- **[Airbyte (`airbytehq/airbyte`)](https://github.com/airbytehq/airbyte)** [![GitHub stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
+- **[Airbyte (`airbytehq/airbyte`)](https://github.com/airbytehq/airbyte)** [![GitHub_Stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
   Leading open-source data integration platform with 500+ connectors, declarative YAML connector builder, and CDC replication for syncing databases and APIs into warehouses and lakehouses.
 
-- **[Dagster (`dagster-io/dagster`)](https://github.com/dagster-io/dagster)** [![GitHub stars](https://img.shields.io/github/stars/dagster-io/dagster?style=social&color=white)](https://github.com/dagster-io/dagster/stargazers)  
+- **[Dagster (`dagster-io/dagster`)](https://github.com/dagster-io/dagster)** [![GitHub_Stars](https://img.shields.io/github/stars/dagster-io/dagster?style=social&color=white)](https://github.com/dagster-io/dagster/stargazers)  
   Modern open-source data orchestrator built around Software-Defined Assets, enabling declarative modeling of data pipelines, freshness policies, and tight dbt/Spark/dlt integration.
 
-- **[dbt Core (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** [![GitHub stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
+- **[dbt Core (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** [![GitHub_Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
   Flagship open-source declarative transformation framework enabling data teams to build modular SQL models, automated schema tests, snapshots, and DAG documentation in version control.
 
-- **[Debezium (`debezium/debezium`)](https://github.com/debezium/debezium)** [![GitHub stars](https://img.shields.io/github/stars/debezium/debezium?style=social&color=white)](https://github.com/debezium/debezium/stargazers)  
+- **[Debezium (`debezium/debezium`)](https://github.com/debezium/debezium)** [![GitHub_Stars](https://img.shields.io/github/stars/debezium/debezium?style=social&color=white)](https://github.com/debezium/debezium/stargazers)  
   Distributed open-source Change Data Capture (CDC) platform that streams row-level database inserts, updates, and deletes from PostgreSQL, MySQL, MongoDB, and Oracle into event pipelines.
 
-- **[Apache SeaTunnel (`apache/seatunnel`)](https://github.com/apache/seatunnel)** [![GitHub stars](https://img.shields.io/github/stars/apache/seatunnel?style=social&color=white)](https://github.com/apache/seatunnel/stargazers)  
+- **[Apache SeaTunnel (`apache/seatunnel`)](https://github.com/apache/seatunnel)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/seatunnel?style=social&color=white)](https://github.com/apache/seatunnel/stargazers)  
   High-performance, distributed open-source data integration framework using declarative HOCON/JSON configs to synchronize and transform batch and streaming data across 100+ connectors.
 
-- **[RisingWave (`risingwavelabs/risingwave`)](https://github.com/risingwavelabs/risingwave)** [![GitHub stars](https://img.shields.io/github/stars/risingwavelabs/risingwave?style=social&color=white)](https://github.com/risingwavelabs/risingwave/stargazers)  
+- **[RisingWave (`risingwavelabs/risingwave`)](https://github.com/risingwavelabs/risingwave)** [![GitHub_Stars](https://img.shields.io/github/stars/risingwavelabs/risingwave?style=social&color=white)](https://github.com/risingwavelabs/risingwave/stargazers)  
   Open-source distributed SQL streaming database written in Rust that maintains incremental materialized views over Kafka, Pulsar, Kinesis, and database CDC streams with PostgreSQL wire compatibility.
 
-- **[Redpanda Connect / Benthos (`redpanda-data/connect`)](https://github.com/redpanda-data/connect)** [![GitHub stars](https://img.shields.io/github/stars/redpanda-data/connect?style=social&color=white)](https://github.com/redpanda-data/connect/stargazers)  
+- **[Redpanda Connect / Benthos (`redpanda-data/connect`)](https://github.com/redpanda-data/connect)** [![GitHub_Stars](https://img.shields.io/github/stars/redpanda-data/connect?style=social&color=white)](https://github.com/redpanda-data/connect/stargazers)  
   Declarative, stateless stream processor written in Go configured via single YAML files with Bloblang mapping, windowing, enrichment, and dozens of streaming sources/sinks.
 
-- **[Apache Beam (`apache/beam`)](https://github.com/apache/beam)** [![GitHub stars](https://img.shields.io/github/stars/apache/beam?style=social&color=white)](https://github.com/apache/beam/stargazers)  
+- **[Apache Beam (`apache/beam`)](https://github.com/apache/beam)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/beam?style=social&color=white)](https://github.com/apache/beam/stargazers)  
   Unified open-source programming model for defining portable batch and streaming data-parallel pipelines in Python, Java, Go, and YAML that execute across Flink, Spark, and Dataflow.
 
-- **[Materialize (`MaterializeInc/materialize`)](https://github.com/MaterializeInc/materialize)** [![GitHub stars](https://img.shields.io/github/stars/MaterializeInc/materialize?style=social&color=white)](https://github.com/MaterializeInc/materialize/stargazers)  
+- **[Materialize (`MaterializeInc/materialize`)](https://github.com/MaterializeInc/materialize)** [![GitHub_Stars](https://img.shields.io/github/stars/MaterializeInc/materialize?style=social&color=white)](https://github.com/MaterializeInc/materialize/stargazers)  
   Incremental view maintenance engine built on Differential Dataflow allowing developers to express complex multi-way joins and aggregations in standard SQL over streaming data.
 
-- **[Apache NiFi (`apache/nifi`)](https://github.com/apache/nifi)** [![GitHub stars](https://img.shields.io/github/stars/apache/nifi?style=social&color=white)](https://github.com/apache/nifi/stargazers)  
+- **[Apache NiFi (`apache/nifi`)](https://github.com/apache/nifi)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/nifi?style=social&color=white)](https://github.com/apache/nifi/stargazers)  
   Visual, flow-based open-source data routing and transformation system with real-time backpressure, provenance tracking, and schema registry support.
 
-- **[dlt — data load tool (`dlt-hub/dlt`)](https://github.com/dlt-hub/dlt)** [![GitHub stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
+- **[dlt — data load tool (`dlt-hub/dlt`)](https://github.com/dlt-hub/dlt)** [![GitHub_Stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
   Open-source Python-first declarative data ingestion library that automatically infers schemas, normalizes nested JSON, handles incremental state, and loads into SQL/lakehouse targets.
 
-- **[Fluvio (`infinyon/fluvio`)](https://github.com/infinyon/fluvio)** [![GitHub stars](https://img.shields.io/github/stars/infinyon/fluvio?style=social&color=white)](https://github.com/infinyon/fluvio/stargazers)  
+- **[Fluvio (`infinyon/fluvio`)](https://github.com/infinyon/fluvio)** [![GitHub_Stars](https://img.shields.io/github/stars/infinyon/fluvio?style=social&color=white)](https://github.com/infinyon/fluvio/stargazers)  
   Distributed, programmable data streaming platform written in Rust with WebAssembly-based SmartModules for inline declarative stream transformations.
 
-- **[Arroyo (`ArroyoSystems/arroyo`)](https://github.com/ArroyoSystems/arroyo)** [![GitHub stars](https://img.shields.io/github/stars/ArroyoSystems/arroyo?style=social&color=white)](https://github.com/ArroyoSystems/arroyo/stargazers)  
+- **[Arroyo (`ArroyoSystems/arroyo`)](https://github.com/ArroyoSystems/arroyo)** [![GitHub_Stars](https://img.shields.io/github/stars/ArroyoSystems/arroyo?style=social&color=white)](https://github.com/ArroyoSystems/arroyo/stargazers)  
   Cloud-native open-source distributed stream processing engine written in Rust designed for high-throughput SQL streaming pipelines, sliding windows, and Parquet/Iceberg sinks.
 
-- **[SQLMesh (`TobikoData/sqlmesh`)](https://github.com/TobikoData/sqlmesh)** [![GitHub stars](https://img.shields.io/github/stars/TobikoData/sqlmesh?style=social&color=white)](https://github.com/TobikoData/sqlmesh/stargazers)  
+- **[SQLMesh (`TobikoData/sqlmesh`)](https://github.com/TobikoData/sqlmesh)** [![GitHub_Stars](https://img.shields.io/github/stars/TobikoData/sqlmesh?style=social&color=white)](https://github.com/TobikoData/sqlmesh/stargazers)  
   Next-generation open-source data transformation and modeling framework offering virtual data environments, stateful incremental execution, built-in unit testing, and multi-dialect SQL transpilation.
 
-- **[PeerDB (`PeerDB-io/peerdb`)](https://github.com/PeerDB-io/peerdb)** [![GitHub stars](https://img.shields.io/github/stars/PeerDB-io/peerdb?style=social&color=white)](https://github.com/PeerDB-io/peerdb/stargazers)  
+- **[PeerDB (`PeerDB-io/peerdb`)](https://github.com/PeerDB-io/peerdb)** [![GitHub_Stars](https://img.shields.io/github/stars/PeerDB-io/peerdb?style=social&color=white)](https://github.com/PeerDB-io/peerdb/stargazers)  
   Fast, open-source Postgres-native ETL and CDC tool purpose-built for streaming PostgreSQL tables into data warehouses (ClickHouse, Snowflake, BigQuery) and object stores.
 
-- **[Numaflow (`numaproj/numaflow`)](https://github.com/numaproj/numaflow)** [![GitHub stars](https://img.shields.io/github/stars/numaproj/numaflow?style=social&color=white)](https://github.com/numaproj/numaflow/stargazers)  
+- **[Numaflow (`numaproj/numaflow`)](https://github.com/numaproj/numaflow)** [![GitHub_Stars](https://img.shields.io/github/stars/numaproj/numaflow?style=social&color=white)](https://github.com/numaproj/numaflow/stargazers)  
   Kubernetes-native stream processing platform for building declarative, massively parallel data and AI streaming pipelines with YAML CRDs.
 
-- **[Meltano (`meltano/meltano`)](https://github.com/meltano/meltano)** [![GitHub stars](https://img.shields.io/github/stars/meltano/meltano?style=social&color=white)](https://github.com/meltano/meltano/stargazers)  
+- **[Meltano (`meltano/meltano`)](https://github.com/meltano/meltano)** [![GitHub_Stars](https://img.shields.io/github/stars/meltano/meltano?style=social&color=white)](https://github.com/meltano/meltano/stargazers)  
   Open-source declarative DataOps CLI combining Singer taps/targets with dbt transformations in Git-versioned YAML projects.
 
-- **[Feldera (`feldera/feldera`)](https://github.com/feldera/feldera)** [![GitHub stars](https://img.shields.io/github/stars/feldera/feldera?style=social&color=white)](https://github.com/feldera/feldera/stargazers)  
+- **[Feldera (`feldera/feldera`)](https://github.com/feldera/feldera)** [![GitHub_Stars](https://img.shields.io/github/stars/feldera/feldera?style=social&color=white)](https://github.com/feldera/feldera/stargazers)  
   Continuous analytics and incremental view maintenance engine powered by DBSP theory, executing standard SQL queries incrementally over streaming changes with exact consistency.
 
-- **[Bytewax (`bytewax/bytewax`)](https://github.com/bytewax/bytewax)** [![GitHub stars](https://img.shields.io/github/stars/bytewax/bytewax?style=social&color=white)](https://github.com/bytewax/bytewax/stargazers)  
+- **[Bytewax (`bytewax/bytewax`)](https://github.com/bytewax/bytewax)** [![GitHub_Stars](https://img.shields.io/github/stars/bytewax/bytewax?style=social&color=white)](https://github.com/bytewax/bytewax/stargazers)  
   Open-source Python stateful stream processing framework powered by Timely Dataflow, letting Python engineers build declarative streaming ETL pipelines without JVM complexity.
 
-- **[Bruin (`bruin-data/bruin`)](https://github.com/bruin-data/bruin)** [![GitHub stars](https://img.shields.io/github/stars/bruin-data/bruin?style=social&color=white)](https://github.com/bruin-data/bruin/stargazers)  
+- **[Bruin (`bruin-data/bruin`)](https://github.com/bruin-data/bruin)** [![GitHub_Stars](https://img.shields.io/github/stars/bruin-data/bruin?style=social&color=white)](https://github.com/bruin-data/bruin/stargazers)  
   All-in-one open-source CLI data pipeline tool unifying declarative SQL/Python transformations, data ingestion, and built-in data quality checks.
 
-- **[Quix Streams (`quixio/quix-streams`)](https://github.com/quixio/quix-streams)** [![GitHub stars](https://img.shields.io/github/stars/quixio/quix-streams?style=social&color=white)](https://github.com/quixio/quix-streams/stargazers)  
+- **[Quix Streams (`quixio/quix-streams`)](https://github.com/quixio/quix-streams)** [![GitHub_Stars](https://img.shields.io/github/stars/quixio/quix-streams?style=social&color=white)](https://github.com/quixio/quix-streams/stargazers)  
   Cloud-native, pure-Python stream processing library for Apache Kafka featuring stateful transformations, tumbling/hopping windows, and DataFrame-like declarative APIs.
 
-- **[Apache Hop (`apache/hop`)](https://github.com/apache/hop)** [![GitHub stars](https://img.shields.io/github/stars/apache/hop?style=social&color=white)](https://github.com/apache/hop/stargazers)  
+- **[Apache Hop (`apache/hop`)](https://github.com/apache/hop)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/hop?style=social&color=white)](https://github.com/apache/hop/stargazers)  
   Open-source metadata-driven visual data orchestration and ETL platform (successor to Pentaho Kettle) supporting portable metadata pipelines across Spark, Flink, and Beam.
 
-- **[Sling (`slingdata-io/sling-cli`)](https://github.com/slingdata-io/sling-cli)** [![GitHub stars](https://img.shields.io/github/stars/slingdata-io/sling-cli?style=social&color=white)](https://github.com/slingdata-io/sling-cli/stargazers)  
+- **[Sling (`slingdata-io/sling-cli`)](https://github.com/slingdata-io/sling-cli)** [![GitHub_Stars](https://img.shields.io/github/stars/slingdata-io/sling-cli?style=social&color=white)](https://github.com/slingdata-io/sling-cli/stargazers)  
   Fast, lightweight open-source data movement and ETL CLI written in Go using declarative YAML replication configs between databases and files.
 
-- **[ksqlDB (`confluentinc/ksql`)](https://github.com/confluentinc/ksql)** [![GitHub stars](https://img.shields.io/github/stars/confluentinc/ksql?style=social&color=white)](https://github.com/confluentinc/ksql/stargazers)  
+- **[ksqlDB (`confluentinc/ksql`)](https://github.com/confluentinc/ksql)** [![GitHub_Stars](https://img.shields.io/github/stars/confluentinc/ksql?style=social&color=white)](https://github.com/confluentinc/ksql/stargazers)  
   Event streaming database purpose-built for Apache Kafka enabling continuous streaming transformations, aggregations, and materialized tables using familiar SQL syntax.
 
 ---
