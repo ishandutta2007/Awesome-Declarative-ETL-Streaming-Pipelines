@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Databricks Lakeflow Declarative Pipelines (formerly Delta Live Tables / DLT)](https://databricks.com)**  
-
-  Declarative ETL framework on Databricks that automates pipeline orchestration, incremental table refreshes, auto-scaling compute, schema evolution, and built-in data quality expectations using SQL or Python.
-
-
-
-- **[dbt Cloud](https://getdbt.com)**  
-
-  Managed analytics engineering platform for developing, testing, documenting, and scheduling declarative SQL and Python data transformations with CI/CD, semantic layer, and lineage tracking.
-
-
-
-- **[Tobiko Cloud (Enterprise SQLMesh)](https://tobikodata.com)**  
-
-  Cloud data transformation platform built on SQLMesh featuring virtual data environments, column-level lineage, automated plan/apply state management, and cross-warehouse SQL transpilation.
-
-
-
-- **[Materialize Cloud](https://materialize.com)**  
-
-  Operational streaming data warehouse powered by Timely and Differential Dataflow that maintains incrementally updated SQL materialized views over live Kafka, PostgreSQL, and MySQL streams.
-
-
-
-- **[Confluent Cloud for Apache Flink](https://confluent.io)**  
-
-  Serverless, cloud-native stream processing service offering unified batch and streaming SQL pipelines tightly integrated with Apache Kafka and Schema Registry.
-
-
-
-- **[RisingWave Cloud](https://risingwave.com)**  
-
-  Fully managed Postgres-compatible streaming database delivering continuous materialized views, real-time ETL, and sub-second analytical queries over event streams and CDC sources.
-
-
-
-- **[Estuary Flow](https://estuary.dev)**  
-
-  Real-time DataOps and declarative pipeline platform unifying streaming CDC ingestion, sub-second SQL/TypeScript transformations, and materialization to warehouses and operational stores.
-
-
-
-- **[StreamSets DataOps Platform (IBM)](https://ibm.com)**  
-
-  Enterprise hybrid data integration platform for designing resilient, drift-aware streaming and batch ETL pipelines with visual drag-and-drop canvases and continuous monitoring.
-
-
-
-- **[Matillion Data Productivity Cloud](https://matillion.com)**  
-
-  Cloud-native ETL/ELT platform combining visual low-code pipeline builders, pushdown SQL transformations, AI-assisted pipeline generation, and Git integration for cloud data warehouses.
-
-
-
-- **[Prophecy](https://prophecy.io)**  
-
-  Low-code data engineering copilot and visual pipeline builder that compiles visual workflows directly into clean, version-controlled Apache Spark, dbt, and Airflow code.
+| Product | Description | Pricing | Free Tier Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[StreamSets DataOps Platform (IBM)](https://ibm.com)** | Enterprise hybrid data integration platform for designing resilient, drift-aware streaming and batch ETL pipelines with visual drag-and-drop canvases and continuous monitoring. | Starts at **$1,050/VPC/month** (4 VPC minimum) or **$4,250/month** (Team package, ~12–20 pipelines). | **30-day free trial** for evaluating real-time and batch pipeline design. | **~$250B+ Market Cap** (~$67.5B–$69.8B annual revenue, IBM) |
+| **[Databricks Lakeflow Declarative Pipelines (formerly Delta Live Tables / DLT)](https://databricks.com)** | Declarative ETL framework on Databricks that automates pipeline orchestration, incremental table refreshes, auto-scaling compute, schema evolution, and built-in data quality expectations using SQL or Python. | Starts at **~$0.20–$0.30/DBU-hour** (Classic Core), **~$0.25–$0.38/DBU-hour** (Classic Pro), or **~$0.45–$0.47/DBU-hour** (Serverless). | **14-day free trial** with **$400 in trial credits** (underlying cloud VM costs apply unless serverless). | **~$40B–$62B+ Valuation** (Multi-billion ARR) |
+| **[Confluent Cloud for Apache Flink](https://confluent.io)** | Serverless, cloud-native stream processing service offering unified batch and streaming SQL pipelines tightly integrated with Apache Kafka and Schema Registry. | Starts at **~$0.21/CFU-hour** (~$0.0035/CFU-minute), plus standard Confluent Cloud networking rates. | **30-day free trial** with **$400 in promotional credits** (Basic Kafka cluster tier also includes free base eCKU components). | **~$11B Valuation** (~$1.17B annual revenue; acquired by IBM) |
+| **[dbt Cloud](https://getdbt.com)** | Managed analytics engineering platform for developing, testing, documenting, and scheduling declarative SQL and Python data transformations with CI/CD, semantic layer, and lineage tracking. | Starter plan starts at **~$100/user/month** (up to 5 seats, 15,000 model builds/month, 5,000 queried metrics). | **Free forever** (Developer plan): **1 developer seat**, 1 project, up to **3,000 successful model builds/month**. | **$4.2B Valuation** ($100M+ ARR) |
+| **[Matillion Data Productivity Cloud](https://matillion.com)** | Cloud-native ETL/ELT platform combining visual low-code pipeline builders, pushdown SQL transformations, AI-assisted pipeline generation, and Git integration for cloud data warehouses. | Credit-based (1–3 credits/task hour); Developer/Small team contracts typically start at **~$20,000–$35,000/year**. | **14-day free trial** with **500 free credits** to test orchestration and transformation pipelines. | **$1.5B Valuation** (~$50M–$100M est. ARR, $312M raised) |
+| **[Materialize Cloud](https://materialize.com)** | Operational streaming data warehouse powered by Timely and Differential Dataflow that maintains incrementally updated SQL materialized views over live Kafka, PostgreSQL, and MySQL streams. | Credit/consumption-based compute pricing (sales-quoted based on cluster sizing). | **7-day free cloud trial** (plus free **Materialize Emulator** container for local development). | **~$600M Est. Valuation** ($100M+ raised) |
+| **[Prophecy](https://prophecy.io)** | Low-code data engineering copilot and visual pipeline builder that compiles visual workflows directly into clean, version-controlled Apache Spark, dbt, and Airflow code. | Professional plan starts at **$150/user/month** (50 credits/user/month); Enterprise Express at **$4,000/month** (up to 20 users). | **Free forever** (Starter plan): **20 credits/month**, local DuckDB execution; plus **21-day free trial** on paid tiers. | **~$260M–$540M Est. Valuation** ($114M+ raised) |
+| **[RisingWave Cloud](https://risingwave.com)** | Fully managed Postgres-compatible streaming database delivering continuous materialized views, real-time ETL, and sub-second analytical queries over event streams and CDC sources. | Basic plan starts at **$0.227/RWU/hour** (1 RWU = 1 vCPU or 4 GB RAM, up to 64 cores). | **7-day free trial** on the Basic plan (up to 64 cores; premium feature trials scoped up to 4 RWUs / 4 CPU cores, 16 GiB RAM). | **$40M Total Funding** (RisingWave Labs) |
+| **[Estuary Flow](https://estuary.dev)** | Real-time DataOps and declarative pipeline platform unifying streaming CDC ingestion, sub-second SQL/TypeScript transformations, and materialization to warehouses and operational stores. | Cloud plan starts at **$0.50/GB** of change data plus **$100/month per connector** (first 6 connectors; $50/month thereafter). | **Free forever** (Developer plan): up to **10 GB/month** of change data and **2 connector instances** (no credit card required). | **$24M Total Funding** (Estuary) |
+| **[Tobiko Cloud (Enterprise SQLMesh)](https://tobikodata.com)** | Cloud data transformation platform built on SQLMesh featuring virtual data environments, column-level lineage, automated plan/apply state management, and cross-warehouse SQL transpilation. | Enterprise/sales-quoted pricing (aligned with Fivetran packaging after acquisition). | **PoC / free trial upon request** (core **SQLMesh** & **SQLGlot** are 100% free open-source for self-hosting). | **$21.8M Total Funding** (prior to Fivetran acquisition) |
 
 
 
